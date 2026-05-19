@@ -1,0 +1,29 @@
+{
+  "toji's attire": {
+    "display": "Toji's Attire",
+    "rarity": "Legendary",
+    "value_num": 46800,
+    "value": "🔑46,800 / 52 viz",
+    "source": "JJK Crate",
+    "demand": 7,
+    "trend": "Stable"
+  },
+  "black flash aura": {
+    "display": "Black Flash Aura",
+    "rarity": "Legendary",
+    "value_num": 27000,
+    "value": "🔑27,000 / 30 viz",
+    "source": "JJK Crate",
+    "demand": 3,
+    "trend": "📉 Dropping"
+  },
+  "onikiri": {
+    "display": "Onikiri",
+    "rarity": "Mythic",
+    "value_num": 4770,
+    "value": "🔑4,770 / 5.3 viz",
+    "source": "Battlepass 1",
+    "demand": 6,
+    "trend": "Stable"
+  }
+}
